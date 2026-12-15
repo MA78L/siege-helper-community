@@ -16,13 +16,13 @@ Open a Siege tower in Summoners War to see counters and win rates in the Summone
 
 - **Counters** need 5+ battles and at least 80% wins. Local results come first. Community teams also need wins in two different Sieges. If a tower has no matches, try turning off **Counters · My monsters only**.
 - **Build ideas** use your local battle records, monster box and materials.
-- **Top defenses** ranks enemy defenses your guild fought and your own guild’s tower defenses by win rate. You’ll see up to five teams per tower type (4★ and 5★) with at least five defense wins each.
+- **Top defenses** shows the best defense win rates across all complete attacks shared by the community. Each failed attack counts as a defense win. You’ll see up to five teams per tower type (4★ and 5★) with at least five defense wins each. The ranking uses all recorded dates. Offline, the heading tells you if you’re seeing a saved community ranking or local records.
 - **Show who attacked whom** gives you the attack counts between guilds in the current three-guild Siege.
 
-Community counters refresh automatically when you start SWEX and during Siege. You only need a new download for plugin updates. Build ideas and top defenses use local records. The one-time import adds to the shared counter pool only.
+Community counters and defense rankings refresh automatically at startup and during Siege. If a newer plugin is available, the SWEX log shows a download link on the first successful sync after startup. Replace the ASAR manually with SWEX closed.
 
 ## What gets shared
 
-When you enable sharing, the plugin registers your installation with Supabase. Each completed attack contributes both teams, the result, the day and hashed battle and Siege IDs. Other players see aggregated counters. This plugin keeps profiles, runes, names and raw logs on your device. Keep your local data folder private.
+When you enable sharing, the plugin registers your installation with Supabase. Each completed attack contributes both teams, the result, the day and hashed battle and Siege IDs. Other players see aggregated counters and defense rankings. This plugin keeps profiles, runes, names and raw logs on your device. Keep your local data folder private.
 
 Turn off **Enable & share** to stop the plugin and future uploads. Previously shared battles stay in the pool.
