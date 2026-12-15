@@ -2,21 +2,27 @@
 
 Open a Siege tower in Summoners War to see counters and win rates in the Summoners War Exporter (SWEX) log. Every matchup comes from recorded battles.
 
-**[Download the SWEX plugin · Beta 1](https://github.com/MA78L/siege-helper-community/releases/download/v0.1.0-beta.1/siege-helper-community.asar)** · 52.4 MiB
+**Enable & share** helps other testers find counters and improves the plugin. Switching it on shares new guild attacks and imports past attacks once from SWGT Logger files for **all accounts and guilds in your SWEX folder**. [What gets shared](#what-gets-shared)
+
+**[Download the SWEX plugin · Beta](https://github.com/MA78L/siege-helper-community/releases/download/beta/siege-helper-community.asar)** · 52.4 MiB
 
 ## Getting started
 
-1. Close SWEX and put `siege-helper-community.asar` in `Summoners War Exporter Files/plugins`.
-2. Open **Settings → Plugins → SiegeHelperCommunity**. Check **Enabled** and **I agree…** to join. **Optional** adds past attacks once from SWGT Logger files across all accounts and guilds in your SWEX folder.
+1. Close SWEX. Put `siege-helper-community.asar` in `Summoners War Exporter Files/plugins`. Replace the previous file if you’re updating.
+2. Open SWEX and go to **Settings → Plugins → SiegeHelperCommunity**. Turn on **Enable & share**, even if you used the previous build. Hover over any setting for help.
 3. Enable **ProfileExport** for the default **My monsters only** filter. Start the SWEX proxy and the game. Open a tower for counters and **Siege Info → Attack** to record guild attacks.
 
-## How it works
+## What you’ll see
 
-- **Counters** use local and community results. Defaults are 5+ battles and at least 80% wins. Shared counters also need wins in two different Sieges.
+- **Counters** need 5+ battles and at least 80% wins. Local results come first. Community teams also need wins in two different Sieges. If a tower has no matches, try turning off **Counters · My monsters only**.
 - **Build ideas** use your local battle records, monster box and materials.
-- **Top defenses** ranks teams from your guild’s attacks and your own guild’s tower stats, using your local records.
-- **Attack breakdown** shows who attacked whom in the current three-guild Siege.
+- **Top defenses** ranks enemy defenses your guild fought and your own guild’s tower defenses by win rate. You’ll see up to five teams per tower type (4★ and 5★) with at least five defense wins each.
+- **Show who attacked whom** gives you the attack counts between guilds in the current three-guild Siege.
 
-### What gets shared
+Community counters refresh automatically when you start SWEX and during Siege. You only need a new download for plugin updates. Build ideas and top defenses use local records. The one-time import adds to the shared counter pool only.
 
-Sharing helps other testers find counters and improves the plugin. After you agree, the plugin registers your installation and sends new guild attacks to Supabase. Each record contains the teams, result, day and hashed battle and Siege IDs. Only aggregated counters go to other players. The optional history import shares the same fields. Profiles, runes, names and raw logs stay local to this plugin. Disabling sharing stops future uploads. Previously shared battles stay in the pool.
+## What gets shared
+
+When you enable sharing, the plugin registers your installation with Supabase. Each completed attack contributes both teams, the result, the day and hashed battle and Siege IDs. Other players see aggregated counters. This plugin keeps profiles, runes, names and raw logs on your device. Keep your local data folder private.
+
+Turn off **Enable & share** to stop the plugin and future uploads. Previously shared battles stay in the pool.
