@@ -4,7 +4,9 @@ Open a Siege tower in Summoners War to see counters and win rates in the Summone
 
 **Enable & share** sends guild attacks and defenses to the shared pool, including past results from SWGT Logger files and Community captures for **all accounts and guilds in your SWEX folder**. Sharing starts when you turn it on. [What gets shared](#what-gets-shared)
 
-**[Download the SWEX plugin · Beta](https://github.com/MA78L/siege-helper-community/releases/download/beta/siege-helper-community.asar)** · 52.4 MiB
+**[Download the SWEX plugin · Beta](https://github.com/MA78L/siege-helper-community/releases/download/beta/siege-helper-community.asar)** · 52.4 MiB · [Terms of use](TERMS.md)
+
+© 2026 MA78L · Free for personal, non-commercial use. Share the official link with your guild. Redistribution and resale require written permission.
 
 You only need the ASAR and SWEX. No separate Monster Inventory plugin, SWGT account or API key is required.
 
