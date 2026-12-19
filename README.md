@@ -38,3 +38,5 @@ Turn off **Enable & share** to stop the plugin and future uploads. Previously sh
 ## Beta feedback
 
 [Report an issue](https://github.com/MA78L/siege-helper-community/issues) with your SWEX version, what you clicked and what you expected to see. Please leave out account exports, raw logs, installation keys and player names.
+
+If Siege Helper saves you time, you can [support MA78L on Ko-fi](https://ko-fi.com/ma78l). It’s entirely optional.
