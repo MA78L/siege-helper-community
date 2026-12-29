@@ -8,7 +8,7 @@ Open a Siege tower in Summoners War and check the Summoners War Exporter (SWEX) 
 
 © 2026 MA78L · Free for personal, non-commercial use. Share the official link with your guild. Redistribution and resale require written permission.
 
-**Already using the original 1.0?** With SWEX closed, replace the ASAR once to get this revision (1.0.1) and enable future automatic updates. Keep the exact filename `siege-helper-community.asar`. Leave your saved data in place.
+**Already using the original 1.0?** With SWEX closed, replace the ASAR once to get this revision (1.0.2) and enable future automatic updates. Keep the exact filename `siege-helper-community.asar`. Leave your saved data in place.
 
 You only need SWEX and one ASAR. No separate database, Monster Inventory plugin, SWGT account or API key is required.
 
@@ -51,6 +51,8 @@ Open a tower to see counters in the SWEX log. On the Siege map, expand a monster
 
 - **Battle data** refreshes automatically at startup, after uploads and on the next Siege request once five minutes have passed. Reopen the tower to refresh the card.
 - **Plugin files** update through **Settings → App → Auto update plugins (if supported)** in SWEX from revision 1.0.1 onward. SWEX checks GitHub at startup, downloads a newer ASAR, verifies its checksum and applies it on restart. Choose **Restart SWEX** or **Later**. With automatic updates off you can use the download link above. The original 1.0 only shows a link in the log after a successful community sync.
+
+On Windows, revision 1.0.2 can retry a failed SWEX download through Electron’s browser network connection. If the log says **downloaded**, restart SWEX to install it. If you only see **update available**, use the GitHub link to replace the file manually. Keep automatic plugin updates enabled for future downloads.
 
 Everyone starts with the same shared pool. Your monster box and local results change which teams you see. Some defenses still have no qualifying counter. Open **Siege Info → Attack** after your battles to help fill those gaps. Check runes and speed before attacking.
 
