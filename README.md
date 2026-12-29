@@ -16,7 +16,20 @@ You only need the ASAR and SWEX. No separate Monster Inventory plugin, SWGT acco
 2. Open SWEX and go to **Settings → Plugins → SiegeHelperCommunity**. Check which accounts share this folder before you turn on **Enable & share**. If you’re upgrading, check the existing setting. Hover over any setting for help.
 3. Enable **ProfileExport** for the default **My monsters only** filter. Start the SWEX proxy and the game. Open a tower for counters. Visit **Siege Info → Attack** and **Defense** to record both sides.
 
+**Just want counters?** Uncheck **Show build ideas**, **Show top defenses** and **Show who attacked whom**. You can turn each one back on separately. These switches only change what you see. **Enable & share** controls the plugin and its uploads.
+
+<details>
+<summary>See the default settings in SWEX</summary>
+
+<img src="docs/Settings.png" width="380" alt="SiegeHelperCommunity settings before activation. Enable and share is off. Target rank is Auto and the counter limit is five.">
+
+</details>
+
 ## What you’ll see
+
+Open a tower to see counters in the SWEX log. On the Siege map, expand a monster under **Build next** to see where you could use it. In this example, Rica needs two more skill-ups for the team in row 5. Row 4 has a speed warning.
+
+<img src="docs/Counters-and-builds.png" width="752" alt="Five counters for Fiona, Lamiella and Driana. The expanded Rica build shows Velajuel, Rica and Kumar with four wins in five battles against that defense.">
 
 - **Target rank** defaults to Auto. It uses your current rank, the recent level of your guild over up to six Sieges and stronger towers. You can also type G3, G2, High G1, Mid G1, Low G1, G1, P1–P3, C1–C3, F1–F3 or All. The target only affects what you see.
 - **Stars** show the rank for each matchup. Recorded counters use the defending guild’s rank. Top defenses use the attackers’ rank. Each rank has its own win rate. G2 and High G1 targets prefer results against G3 and G2, then High G1. Lower targets can also use higher-level results.
