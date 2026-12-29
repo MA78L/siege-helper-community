@@ -12,9 +12,13 @@ You only need the ASAR and SWEX. No separate Monster Inventory plugin, SWGT acco
 
 ## Getting started
 
-1. Close SWEX. Put `siege-helper-community.asar` in `Summoners War Exporter Files/plugins`. Replace the previous file if you’re updating.
-2. Open SWEX and go to **Settings → Plugins → SiegeHelperCommunity**. Check which accounts share this folder before you turn on **Enable & share**. If you’re upgrading, check the existing setting. Hover over any setting for help.
-3. Enable **ProfileExport** for the default **My monsters only** filter. Start the SWEX proxy and the game. Open a tower for counters. Visit **Siege Info → Attack** and **Defense** to record both sides.
+1. Close SWEX. Download **one file**, `siege-helper-community.asar`, and put it in `Summoners War Exporter Files/plugins`. Replace the old copy when updating. The plugin gets community results automatically. You don’t need anyone else’s data folder.
+2. Start SWEX. Under **Settings → Plugins**, enable **ProfileExport**. In **SiegeHelperCommunity**, review which accounts use your SWEX folder and turn on **Enable & share**.
+3. **Start the proxy before logging into the game.** If the game was already open, close it and log in again. Look for **Community · … counters available** in the SWEX log.
+4. Open the **Summoned Monster Shrine** and load both tabs. Your profile already includes the regular monster storage. Reopen the shrine after moving or summoning monsters to refresh it.
+5. Enter the **Siege map**, wait a few seconds for the overview, then open a tower. Check the SWEX log and expand **More counters** or **Show more**. For additional guild results, load **Siege Info → Attack** and **Defense**, then reopen the tower. You can also load available past Sieges.
+
+**Missing teams?** Try **Target rank → All**, turn off **Exact rank only** and temporarily uncheck **Counters · My monsters only**. Reopen the same tower. If teams appear, check your rank and profile before restoring your filters. If the community sync failed, check the SWEX log for the error. Opening buildings alone cannot replace a missed login.
 
 **Just want counters?** Uncheck **Show build ideas**, **Show top defenses** and **Show who attacked whom**. You can turn each one back on separately. These switches only change what you see. **Enable & share** controls the plugin and its uploads.
 
