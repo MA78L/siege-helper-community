@@ -8,9 +8,16 @@ Open a Siege tower in Summoners War and check the Summoners War Exporter (SWEX) 
 
 © 2026 MA78L · Free for personal, non-commercial use. Share the official link with your guild. Redistribution and resale require written permission.
 
-You only need the ASAR and SWEX. No separate Monster Inventory plugin, SWGT account or API key is required.
+**Already using the original 1.0?** With SWEX closed, replace the ASAR once to get this revision (1.0.1) and enable future automatic updates. Keep the exact filename `siege-helper-community.asar`. Leave your saved data in place.
+
+You only need SWEX and one ASAR. No separate database, Monster Inventory plugin, SWGT account or API key is required.
 
 ## Getting started
+
+<img src="docs/Quickstart.png" width="896" alt="Install the ASAR, enable ProfileExport and Enable &amp; share, start the proxy before login, open both Summoned Monster Shrine tabs, then open a Siege tower.">
+
+<details>
+<summary>Text instructions and troubleshooting</summary>
 
 1. Close SWEX. Download **one file**, `siege-helper-community.asar`, and put it in `Summoners War Exporter Files/plugins`. Replace the old copy when updating. The plugin gets community results automatically. You don’t need anyone else’s data folder.
 2. Start SWEX. Under **Settings → Plugins**, enable **ProfileExport**. In **SiegeHelperCommunity**, review which accounts use your SWEX folder and turn on **Enable & share**.
@@ -20,14 +27,9 @@ You only need the ASAR and SWEX. No separate Monster Inventory plugin, SWGT acco
 
 **Missing teams?** Try **Target rank → All**, turn off **Exact rank only** and temporarily uncheck **Counters · My monsters only**. Reopen the same tower. If teams appear, check your rank and profile before restoring your filters. If the community sync failed, check the SWEX log for the error. Opening buildings alone cannot replace a missed login.
 
-**Just want counters?** Uncheck **Show build ideas**, **Show top defenses** and **Show who attacked whom**. You can turn each one back on separately. These switches only change what you see. **Enable & share** controls the plugin and its uploads.
-
-<details>
-<summary>See the default settings in SWEX</summary>
-
-<img src="docs/Settings.png" width="380" alt="SiegeHelperCommunity settings before activation. Enable and share is off. Target rank is Auto and the counter limit is five.">
-
 </details>
+
+**Just want counters?** Uncheck **Show build ideas**, **Show top defenses** and **Show who attacked whom**. You can turn each one back on separately. These switches only change what you see. **Enable & share** controls the plugin and its uploads.
 
 ## What you’ll see
 
@@ -38,13 +40,17 @@ Open a tower to see counters in the SWEX log. On the Siege map, expand a monster
 - **Target rank** defaults to Auto. It uses your current rank, the recent level of your guild over up to six Sieges and stronger towers. You can also type G3, G2, High G1, Mid G1, Low G1, G1, P1–P3, C1–C3, F1–F3 or All. The target only affects what you see.
 - **Stars** show the rank for each matchup. Recorded counters use the defending guild’s rank. Top defenses use the attackers’ rank. Each rank has its own win rate. G2 and High G1 targets prefer results against G3 and G2, then High G1. Lower targets can also use higher-level results.
 - **G1 bands** are local conventions. High covers ranks 101–200, Mid 201–400 and Low 401+ within G1. Siege rankings and guild profiles can establish a guild’s placement around the start of the battle. **Exact rank only** limits results to the selected rank. Exact G1 covers every G1 band. **All** combines all results, including unknown ranks.
-- **Placement unknown** marks G1 counters without a reliable placement. At G2, High G1 and Mid G1 they appear only if no eligible counter matches your filters. Local results take priority. **Recent Top 100** means a qualifying local sample against opponents seen in the Top 100 on at least two days in the four weeks before the Siege. This hint only changes the order of alternatives. It never grants High G1 status. G3 and exact rank filters stay strict.
-- **Recommended counters** need 5+ battles and at least 80% wins. Ranked pool results also need wins in two different Sieges. **My attacks** can show your own results after two battles. Additional counters may have smaller samples or just a **Seen** count. Check turn order before using a team flagged **Info needed**.
+- **Placement unknown** marks G1 counters without a reliable placement. At G2, High G1 and Mid G1 they enter the main recommendations only if no eligible counter matches your filters. Local results take priority. **Recent Top 100** means a qualifying local sample against opponents seen in the Top 100 on at least two days in the four weeks before the Siege. This hint only changes the order of alternatives. It never grants High G1 status. G3 and exact rank filters stay strict.
+- **Recommended counters** need 5+ battles and at least 80% wins. Ranked pool results also need wins in two different Sieges. **My attacks** can show your own results after two battles. Check turn order before using a team flagged **Info needed**.
+- **More counters** includes smaller community samples and G3 examples. **2/2** means two recorded wins in two fights. **Seen 2×** means two sources showed the matchup without a verified result. Expand **Show more** for the rest. **Other recorded attacks** lists teams with at least one win that fall below 80% in that sample or lost your last attempt. These are for reference only.
 - **Build ideas** use your recent battles, the shared pool, observed matchups and your box. **Build next** shows up to ten suggestions. Open the Summoned Monster Shrine to refresh stored skill-ups, then re-enter the Siege map.
 - **Top defenses** ranks up to five teams per tower type (4★ and 5★) by win rate. Each team needs at least five wins and appearances in three different Sieges. A defense counts even when the attacking team is hidden.
 - **Show who attacked whom** gives you the attack counts between guilds in the current three-guild Siege.
 
-Community counters and defense rankings refresh automatically at startup and during Siege. If a newer plugin is available, the SWEX log shows a download link on the first successful sync after startup. Replace the ASAR manually with SWEX closed.
+## Updates
+
+- **Battle data** refreshes automatically at startup, after uploads and on the next Siege request once five minutes have passed. Reopen the tower to refresh the card.
+- **Plugin files** update through **Settings → App → Auto update plugins (if supported)** in SWEX from revision 1.0.1 onward. SWEX checks GitHub at startup, downloads a newer ASAR, verifies its checksum and applies it on restart. Choose **Restart SWEX** or **Later**. With automatic updates off you can use the download link above. The original 1.0 only shows a link in the log after a successful community sync.
 
 Everyone starts with the same shared pool. Your monster box and local results change which teams you see. Some defenses still have no qualifying counter. Open **Siege Info → Attack** after your battles to help fill those gaps. Check runes and speed before attacking.
 
@@ -52,7 +58,7 @@ Everyone starts with the same shared pool. Your monster box and local results ch
 
 When you enable sharing, the plugin registers your installation with Supabase. Completed attacks contribute both teams. Defense reports contribute only the defending team. Each report includes the result, day, both guilds’ Siege ranks when available and hashed identifiers. For G1, the plugin shares the placement band when known. Exact placements stay on your device. The plugin combines the Siege, battle time and player IDs into a single hash on your device so reports from both sides can be matched. Only complete attacks contribute to counters. Known battles below Fighter 1 are excluded.
 
-Other players see aggregated counters and defense rankings. Supabase matches G1 bands across installations using a hash of the server, Siege and guild. The helper uses local in-game observations first, then matching community reports. For missing G1 placements on a live European map it can query SWGT’s public leaderboard with the server and public guild ID. SWGT sees your IP address. No login is sent. Profiles, exact places, Top 100 history, runes, names, original player IDs and raw logs stay on your device. Keep your local data folder private.
+Other players see aggregated counters and defense rankings. A matchup may have just one recorded attack. Supabase matches G1 bands across installations using a hash of the server, Siege and guild. The helper uses local in-game observations first, then matching community reports. For missing G1 placements on a live European map it can query SWGT’s public leaderboard with the server and public guild ID. SWGT sees your IP address. No login is sent. The helper keeps profiles, exact places, Top 100 history, runes, names, original player IDs and raw logs on your device. Keep your local data folder private.
 
 Turn off **Enable & share** to stop the plugin and future uploads. Previously shared battles stay in the pool.
 
