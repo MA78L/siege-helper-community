@@ -1,14 +1,16 @@
-# Siege Helper Community 1.0
+# Siege Helper Community 1.0.3
 
 Open a Siege tower in Summoners War and check the Summoners War Exporter (SWEX) log for counters you can build. A win rate shows recorded results. **Seen 3×** means three distinct sources show that matchup. The outcome is unknown, so these sightings never count as wins or losses.
 
 **Enable & share** sends guild attacks and defenses to the shared pool, including past results from SWGT Logger files and Community captures for **all accounts and guilds in your SWEX folder**. Sharing starts when you turn it on. [What gets shared](#what-gets-shared)
 
-**[Download Siege Helper 1.0](https://github.com/MA78L/siege-helper-community/releases/download/v1.0/siege-helper-community.asar)** · 52.8 MiB · [Terms of use](TERMS.md)
+**[Download Siege Helper 1.0.3](https://github.com/MA78L/siege-helper-community/releases/download/v1.0.3/siege-helper-community.asar)** · 52.8 MiB · [Terms of use](TERMS.md)
 
 © 2026 MA78L · Free for personal, non-commercial use. Share the official link with your guild. Redistribution and resale require written permission.
 
-**Already using the original 1.0?** With SWEX closed, replace the ASAR once to get this revision (1.0.2) and enable future automatic updates. Keep the exact filename `siege-helper-community.asar`. Leave your saved data in place.
+[What's new in 1.0.3](https://github.com/MA78L/siege-helper-community/releases/tag/v1.0.3)
+
+**Already using the original 1.0?** With SWEX closed, replace the ASAR once to get version 1.0.3 and enable future automatic updates. Keep the exact filename `siege-helper-community.asar`. Leave your saved data in place.
 
 You only need SWEX and one ASAR. No separate database, Monster Inventory plugin, SWGT account or API key is required.
 
@@ -43,6 +45,8 @@ Open a tower to see counters in the SWEX log. On the Siege map, expand a monster
 - **Placement unknown** marks G1 counters without a reliable placement. At G2, High G1 and Mid G1 they enter the main recommendations only if no eligible counter matches your filters. Local results take priority. **Recent Top 100** means a qualifying local sample against opponents seen in the Top 100 on at least two days in the four weeks before the Siege. This hint only changes the order of alternatives. It never grants High G1 status. G3 and exact rank filters stay strict.
 - **Recommended counters** need 5+ battles and at least 80% wins. Ranked pool results also need wins in two different Sieges. **My attacks** can show your own results after two battles. Check turn order before using a team flagged **Info needed**.
 - **More counters** includes smaller community samples and G3 examples. **2/2** means two recorded wins in two fights. **Seen 2×** means two sources showed the matchup without a verified result. Expand **Show more** for the rest. **Other recorded attacks** lists teams with at least one win that fall below 80% in that sample or lost your last attempt. These are for reference only.
+- **No record yet** means there is no verified result against this defense. With **Exact rank only** off, Fighter through Punisher and **All** can also show teams that have worked against similar defenses. These suggestions never add to win rates or rank statistics. The helper looks for three options where possible, subject to your box, rank, tower and display limit.
+- **Needs building** means you own the team but still need to finish at least one monster. Check the highlighted icons. Monsters in storage and the shrine can count before awakening. Check your resources and runes separately.
 - **Build ideas** use your recent battles, the shared pool, observed matchups and your box. **Build next** shows up to ten suggestions. Open the Summoned Monster Shrine to refresh stored skill-ups, then re-enter the Siege map.
 - **Top defenses** ranks up to five teams per tower type (4★ and 5★) by win rate. Each team needs at least five wins and appearances in three different Sieges. A defense counts even when the attacking team is hidden.
 - **Show who attacked whom** gives you the attack counts between guilds in the current three-guild Siege.
@@ -52,7 +56,7 @@ Open a tower to see counters in the SWEX log. On the Siege map, expand a monster
 - **Battle data** refreshes automatically at startup, after uploads and on the next Siege request once five minutes have passed. Reopen the tower to refresh the card.
 - **Plugin files** update through **Settings → App → Auto update plugins (if supported)** in SWEX from revision 1.0.1 onward. SWEX checks GitHub at startup, downloads a newer ASAR, verifies its checksum and applies it on restart. Choose **Restart SWEX** or **Later**. With automatic updates off you can use the download link above. The original 1.0 only shows a link in the log after a successful community sync.
 
-On Windows, revision 1.0.2 can retry a failed SWEX download through Electron’s browser network connection. If the log says **downloaded**, restart SWEX to install it. If you only see **update available**, use the GitHub link to replace the file manually. Keep automatic plugin updates enabled for future downloads.
+On Windows, revisions 1.0.2 and later can retry a failed SWEX download through Electron’s browser network connection. If the log says **downloaded**, restart SWEX to install it. If you only see **update available**, use the GitHub link to replace the file manually. Keep automatic plugin updates enabled for future downloads.
 
 Everyone starts with the same shared pool. Your monster box and local results change which teams you see. Some defenses still have no qualifying counter. Open **Siege Info → Attack** after your battles to help fill those gaps. Check runes and speed before attacking.
 
