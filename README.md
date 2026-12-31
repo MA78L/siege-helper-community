@@ -8,7 +8,7 @@ Open a Siege tower in Summoners War and check the Summoners War Exporter (SWEX) 
 
 © 2026 MA78L · Free for personal, non-commercial use. Share the official link with your guild. Redistribution and resale require written permission.
 
-[What's new in 1.0.3](https://github.com/MA78L/siege-helper-community/releases/tag/v1.0.3)
+[What's new in 1.0.3](https://github.com/MA78L/siege-helper-community/releases/tag/v1.0.3) · [Inside the shared pool](#inside-the-shared-pool)
 
 **Already using the original 1.0?** With SWEX closed, replace the ASAR once to get version 1.0.3 and enable future automatic updates. Keep the exact filename `siege-helper-community.asar`. Leave your saved data in place.
 
@@ -32,6 +32,22 @@ You only need SWEX and one ASAR. No separate database, Monster Inventory plugin,
 </details>
 
 **Just want counters?** Uncheck **Show build ideas**, **Show top defenses** and **Show who attacked whom**. You can turn each one back on separately. These switches only change what you see. **Enable & share** controls the plugin and its uploads.
+
+## Inside the shared pool
+
+You can look up counters in your first Siege. Before anyone else contributed, my SWEX logs already covered **1,216 different defenses**. That includes attacks by my guildmates.
+
+<p align="center">
+  <img src="docs/siege-attacks.svg" width="392" alt="7,353 recorded attacks. MA78L’s logs contributed 6,769 (92.1%) and other users added 584 (7.9%).">
+  &nbsp;
+  <img src="docs/siege-ideas.svg" width="392" alt="Distinct matchups by source. 1,244 from G3 Siege videos, 898 adapted from G1–G3 teams and 471 from public counter guides.">
+</p>
+
+I also collected matchups from **367 videos labeled G3** and public counter guides. Where records were sparse, I matched successful G1–G3 offenses to similar defenses. Those ideas are unproven in the new matchup. **Only recorded battles count toward win rates.**
+
+*Snapshot from 31 Dec 2026. Each matchup pairs one offense with one defense. The same matchup can appear in multiple sources.*
+
+**Playing P1–P3?** In a test with every Fire, Water and Wind monster up to nat 4, the plugin showed at least three teams for each of the 245 Punisher defenses we checked. Your box, rank filters and past results can narrow that list. Check **Info needed** before racing a fast defense.
 
 ## What you’ll see
 

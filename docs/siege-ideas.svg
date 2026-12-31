@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="336" viewBox="0 0 400 336" role="img" aria-labelledby="title description">
+<title id="title">Counter ideas</title>
+<desc id="description">Distinct offense and defense pairings per source. 1,244 from G3 videos, 898 adapted from G1–G3 teams and 471 from public counter guides.</desc>
+<rect x=".5" y=".5" width="399" height="335" rx="16" fill="#122339" stroke="#29435b"/>
+<g font-family="Segoe UI, Arial, sans-serif">
+<text x="22" y="38" font-size="21" fill="#f6f9ff" font-weight="700" text-anchor="start">Counter ideas</text>
+<g transform="translate(353 15)" stroke="#71bfff" stroke-width="2" fill="none" stroke-linejoin="round" stroke-linecap="round">
+<path d="M1 8 13 2l12 6-12 6L1 8ZM1 14l12 6 12-6M1 20l12 6 12-6"/>
+</g>
+<text x="22" y="65" font-size="15" fill="#b3c9df" font-weight="400" text-anchor="start">Distinct matchups per source</text>
+<text x="22" y="111" font-size="16" fill="#f6f9ff" font-weight="400" text-anchor="start">G3 Siege videos</text>
+<text x="377" y="111" font-size="18" fill="#71bfff" font-weight="700" text-anchor="end">1,244</text>
+<rect x="22" y="125" width="356" height="13" rx="6.5" fill="#29435b"/>
+<rect x="22" y="125" width="356.00" height="13" rx="6.5" fill="#71bfff"/>
+<text x="22" y="189" font-size="16" fill="#f6f9ff" font-weight="400" text-anchor="start">Adapted from G1–G3 teams</text>
+<text x="377" y="189" font-size="18" fill="#59e2bc" font-weight="700" text-anchor="end">898</text>
+<rect x="22" y="203" width="356" height="13" rx="6.5" fill="#29435b"/>
+<rect x="22" y="203" width="256.98" height="13" rx="6.5" fill="#59e2bc"/>
+<text x="22" y="267" font-size="16" fill="#f6f9ff" font-weight="400" text-anchor="start">Public counter guides</text>
+<text x="377" y="267" font-size="18" fill="#ffcd76" font-weight="700" text-anchor="end">471</text>
+<rect x="22" y="281" width="356" height="13" rx="6.5" fill="#29435b"/>
+<rect x="22" y="281" width="134.79" height="13" rx="6.5" fill="#ffcd76"/>
+</g>
+</svg>
