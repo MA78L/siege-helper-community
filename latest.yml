@@ -1,6 +1,6 @@
-version: 1.0.2
+version: 1.0.3
 file: siege-helper-community.asar
-url: https://github.com/MA78L/siege-helper-community/releases/download/v1.0/siege-helper-community.asar
-sha512: 8a81d3dc60648f3402758321e07b0350fb30c1127754149cff51d8c7c958dbac68299a1a39228dd02b3dad3f91e4c7c3f135c21eade2460b46ba1f7882b177f2
-size: 55348175
-releaseDate: 2026-12-29T22:00:58.396Z
+url: https://github.com/MA78L/siege-helper-community/releases/download/v1.0.3/siege-helper-community.asar
+sha512: 5a8b18acd3e510210da8046072940442a323ac74ed175595447eb269abd6522b61db9ba02caca597717d569e87410eb83f0904ff9ca34afafc105557b399f0da
+size: 55396307
+releaseDate: 2026-12-31T01:15:18.554Z
